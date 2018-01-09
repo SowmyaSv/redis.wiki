@@ -7,6 +7,7 @@ Status:Red
 
 ## File types
 
+Which file extensions did you enable linting, and which bears were used?
 **.yml, **.c, **.h, **.lua, **.css, **.cpp, **.html, **.md, **.rb, **.hpp, **.markdown
 ignore = 
 [yaml]
