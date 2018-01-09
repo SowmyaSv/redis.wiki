@@ -11,9 +11,8 @@ Status:Red
 Which file extensions did you enable linting, and which bears were used?
 | Ext.  | Bears used
 | ----- | -----------
-| .*    | FilenameBear, InvalidLinkBear, LineCountBear, LineLengthBear, SpaceConsistencyBear
 | .yml  | YAMLLintBear, LineLengthBear
-| .html | HTMLLintBear, BootLintBear, LineLengthBear
+| .html | HTMLLintBear, BootLintBear, LineLengthBear, KeywordBear
 | .rb   | LineLengthBear, RubySmellBear, RuboCopBear, RubySyntaxBear
 | .c    | CSecurityBear, GNUIndentBear, ClangComplexityBear
 | .h    | CSecurityBear, GNUIndentBear, ClangComplexityBear
