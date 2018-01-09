@@ -1,6 +1,6 @@
 # Initial findings
 
- https://github.com/SowmyaSv/redis.git SowmyaSv/redis
+https://github.com/SowmyaSv/redis.git SowmyaSv/redis
 
 https://clbin.com 2>/dev/null
 Status:Red
